@@ -1,0 +1,94 @@
+/* GLOBAL STYLE */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #eef2f7, #ffffff);
+  color: #2c3e50;
+}
+
+   /* HEADER + LOGO */
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: linear-gradient(90deg, #1f3c88, #2c3e50);
+  color: #fff;
+  padding: 18px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  width: 10rem;
+  height: auto;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header-text p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+   /* MAP CONTAINER */
+#map {
+  width: 92%;
+  height: 540px;
+  margin: 30px auto;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  background: #fff;
+}
+
+   /* LEAFLET CONTROL STYLE */
+.leaflet-control-zoom {
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom a {
+  background-color: #1f3c88;
+  color: #fff;
+  font-weight: bold;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #16306d;
+}
+
+   /* POPUP STYLE */
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.leaflet-popup-content b {
+  font-size: 15px;
+  color: #1f3c88;
+}
+
+
+    /* FOOTER STYLE */
+.footer {
+  margin-top: 40px;
+  padding: 18px 10px;
+  text-align: center;
+  background: #1f3c88;
+  color: #fff;
+  font-size: 14px;
+}
+
+.footer-dev {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.9;
+}
